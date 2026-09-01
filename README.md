@@ -1,35 +1,54 @@
-## 👋 Hi, I’m Ashrith
+## 👋 Hi, I'm Ashrith
 
-I am a graduate student and aspiring software engineer with a strong interest in Artificial Intelligence and data-driven systems. I enjoy building practical software solutions and continuously improving my technical skill set through hands-on projects.
+Graduate student and aspiring software engineer working in **Artificial Intelligence** and
+data-driven systems. Most of what I build sits somewhere between machine learning and the thing it
+is supposed to control — reinforcement learning agents, robots, interpretability tooling, and
+interfaces that read gestures and speech instead of clicks.
 
-### 👯 Collaboration
-I am actively looking to collaborate with software-based teams and open-source projects where I can contribute, learn best practices, and grow as an engineer.
+---
 
-### 🌱 Currently Learning
-- Artificial Intelligence (AI)
-- Machine Learning
-- Data Science
-- Generative AI
+### 🔬 Featured work
 
-### 🔗 Links
-- 🌐 **Portfolio:** https://ashrith01.github.io/
-- 💻 **GitHub:** https://github.com/ashrith01
+| Project | What it is |
+| --- | --- |
+| **[CFPB Complaint XAI Audit](https://github.com/ashrith01/cfpb-complaint-xai-audit)** | Fine-tuned DistilBERT for consumer-complaint routing (8 classes, macro-F1 0.85), plus a quantitative faithfulness audit showing Integrated Gradients, SHAP and attention rollout agree on only 13–29% of their top-attributed tokens. |
+| **[ApplyTeX](https://github.com/ashrith01/applytex)** | LaTeX-native, evidence-grounded resume tailoring for ATS-focused job applications. |
+| **[RL Navigation](https://github.com/ashrith01/RL_Navigation)** | Q-Learning, Double/Dueling DQN with prioritised replay, and PPO for grid-world navigation, benchmarked against Dijkstra across static, patrolling and homing obstacle regimes. |
+| **[2048 with Deep RL](https://github.com/ashrith01/2048-Game-Using-Deep-Reinforcement-Learning)** | DQN vs Dueling DQN learning 2048 from scratch, reaching the 1024 tile and beating published deep Q-learning baselines. |
+| **[Lawn-Mowing Robot (ROS)](https://github.com/ashrith01/LawnMoving-Robot-Using-ROS)** | Differential-drive robot in ROS + Gazebo that drives a boustrophedon coverage path and detours around obstacles with LiDAR wall-following. |
+| **[Hand-Gesture HCI](https://github.com/ashrith01/A-Real-Time-Human-Computer-Interaction-using-Hand-Gestures-in-OpenCV)** | Virtual mouse and keyboard driven entirely by hand gestures, using MediaPipe landmarks and OpenCV. |
 
-### 📫 Contact
-- **Email:** ashrith.vadde@gmail.com
+More in the [repositories tab](https://github.com/ashrith01?tab=repositories) — sentence-embedding
+comparisons for summarisation, CNN speech-command recognition, deep-ensemble image classification,
+Kalman filter tracking, and assorted algorithms coursework.
 
+---
 
-<!--
-**ashrith01/ashrith01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Working with
 
-Here are some ideas to get you started:
+**Languages** — Python, MATLAB, Java, SQL, LaTeX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**ML / DL** — PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face Transformers
+
+**Interpretability** — Integrated Gradients, SHAP, attention analysis
+
+**RL** — DQN, Dueling/Double DQN, PPO, Q-Learning, Optuna
+
+**CV / NLP** — OpenCV, MediaPipe, sentence-transformers, NLTK
+
+**Systems** — ROS, Gazebo, PySpark, Git, Docker
+
+---
+
+### 🌱 Currently
+
+Working on model interpretability and faithfulness, generative AI, and applied reinforcement
+learning. Looking to collaborate with software teams and open-source projects where I can
+contribute and pick up good practice.
+
+---
+
+### 📫 Reach me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-ashrith01.github.io-2E6DB4)](https://ashrith01.github.io/)
+[![Email](https://img.shields.io/badge/Email-ashrith.vadde@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:ashrith.vadde@gmail.com)
