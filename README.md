@@ -1,54 +1,71 @@
 ## 👋 Hi, I'm Ashrith
 
-Graduate student and aspiring software engineer working in **Artificial Intelligence** and
-data-driven systems. Most of what I build sits somewhere between machine learning and the thing it
-is supposed to control — reinforcement learning agents, robots, interpretability tooling, and
-interfaces that read gestures and speech instead of clicks.
+Graduate student and software engineer working on **Artificial Intelligence** and data-driven
+systems — with a particular interest in whether a model's explanation actually reflects what the
+model did. I like projects that end in a number I can defend.
+
+📍 Houston, TX · 🌐 [Portfolio](https://ashrith01.github.io/) · 📫 ashrith.vadde@gmail.com
 
 ---
 
-### 🔬 Featured work
+### 📄 Publications
 
-| Project | What it is |
+- **A Real-Time Human Computer Interaction Using Hand Gestures in OpenCV** — *ICTIS 2023*,
+  Springer, Lecture Notes in Networks and Systems vol. 720, pp. 271–282.
+  [DOI: 10.1007/978-981-99-3761-5_26](https://doi.org/10.1007/978-981-99-3761-5_26)
+- **Playing Maze using Voice Commands** — *IEEE ICCCNT 2023*, Delhi, India, pp. 1–7.
+  [DOI: 10.1109/ICCCNT56998.2023.10307127](https://doi.org/10.1109/ICCCNT56998.2023.10307127)
+
+---
+
+### 🔬 Featured Work
+
+**Explainability & NLP**
+
+| Project | What it does |
 | --- | --- |
-| **[CFPB Complaint XAI Audit](https://github.com/ashrith01/cfpb-complaint-xai-audit)** | Fine-tuned DistilBERT for consumer-complaint routing (8 classes, macro-F1 0.85), plus a quantitative faithfulness audit showing Integrated Gradients, SHAP and attention rollout agree on only 13–29% of their top-attributed tokens. |
-| **[ApplyTeX](https://github.com/ashrith01/applytex)** | LaTeX-native, evidence-grounded resume tailoring for ATS-focused job applications. |
-| **[RL Navigation](https://github.com/ashrith01/RL_Navigation)** | Q-Learning, Double/Dueling DQN with prioritised replay, and PPO for grid-world navigation, benchmarked against Dijkstra across static, patrolling and homing obstacle regimes. |
-| **[2048 with Deep RL](https://github.com/ashrith01/2048-Game-Using-Deep-Reinforcement-Learning)** | DQN vs Dueling DQN learning 2048 from scratch, reaching the 1024 tile and beating published deep Q-learning baselines. |
-| **[Lawn-Mowing Robot (ROS)](https://github.com/ashrith01/LawnMoving-Robot-Using-ROS)** | Differential-drive robot in ROS + Gazebo that drives a boustrophedon coverage path and detours around obstacles with LiDAR wall-following. |
-| **[Hand-Gesture HCI](https://github.com/ashrith01/A-Real-Time-Human-Computer-Interaction-using-Hand-Gestures-in-OpenCV)** | Virtual mouse and keyboard driven entirely by hand gestures, using MediaPipe landmarks and OpenCV. |
+| [CFPB Complaint XAI Audit](https://github.com/ashrith01/cfpb-complaint-xai-audit) | Fine-tuned DistilBERT for consumer-complaint routing (macro-F1 0.85), plus a quantitative faithfulness audit: Integrated Gradients, SHAP and attention rollout agree on only 13–29% of their top-attributed tokens |
+| [Sentence Embeddings for Summarization](https://github.com/ashrith01/Comparative-Study-of-Sentense-Embedding-Techniques-on-News-Summarization) | Five encoders benchmarked under LexRank on 2,225 BBC articles; LaBSE leads on ROUGE-1/2/L |
+| [ApplyTeX](https://github.com/ashrith01/applytex) | LaTeX-native, evidence-grounded resume tailoring for ATS-focused applications |
 
-More in the [repositories tab](https://github.com/ashrith01?tab=repositories) — sentence-embedding
-comparisons for summarisation, CNN speech-command recognition, deep-ensemble image classification,
-Kalman filter tracking, and assorted algorithms coursework.
+**Reinforcement Learning**
+
+| Project | What it does |
+| --- | --- |
+| [2048 with Deep RL](https://github.com/ashrith01/2048-Game-Using-Deep-Reinforcement-Learning) | DQN vs Dueling DQN in PyTorch, tuned with Optuna; reaches the 1024 tile and beats the published baseline |
+| [RL Navigation](https://github.com/ashrith01/RL_Navigation) | Q-Learning, Dueling Double DQN with PER, and PPO on a grid world with dynamic obstacles, benchmarked against Dijkstra |
+| [Atari Breakout with DQN](https://github.com/ashrith01/Atari-Breakout-Using-Deep-Q-Learning) | Deep Q-Learning agent trained from raw gameplay frames |
+
+**Computer Vision & Robotics**
+
+| Project | What it does |
+| --- | --- |
+| [Hand-Gesture HCI](https://github.com/ashrith01/A-Real-Time-Human-Computer-Interaction-using-Hand-Gestures-in-OpenCV) | 📄 Virtual mouse and keyboard from webcam hand gestures — OpenCV + MediaPipe |
+| [Voice-Controlled Maze](https://github.com/ashrith01/Playing-Maze-Using-Voice-Commands) | 📄 CNN speech-command recogniser at 94.57% accuracy driving a MATLAB maze game |
+| [Lawn-Mowing Robot](https://github.com/ashrith01/LawnMoving-Robot-Using-ROS) | Autonomous coverage planning and LiDAR obstacle avoidance in ROS + Gazebo |
+| [Face Filters](https://github.com/ashrith01/Face-Filters-Using-OpenCV) | Snapchat-style filters with Haar cascades and a PyQt5 GUI |
+
+<sub>📄 = published work</sub>
 
 ---
 
-### 🛠️ Working with
+### 🛠 Tech Stack
 
-**Languages** — Python, MATLAB, Java, SQL, LaTeX
+**Languages** · Python · MATLAB · Java · SQL
 
-**ML / DL** — PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face Transformers
+**ML / DL** · PyTorch · TensorFlow · Keras · scikit-learn · Hugging Face Transformers · PySpark MLlib
 
-**Interpretability** — Integrated Gradients, SHAP, attention analysis
+**Focus areas** · Explainable AI · NLP · Reinforcement Learning · Computer Vision · Robotics (ROS)
 
-**RL** — DQN, Dueling/Double DQN, PPO, Q-Learning, Optuna
-
-**CV / NLP** — OpenCV, MediaPipe, sentence-transformers, NLTK
-
-**Systems** — ROS, Gazebo, PySpark, Git, Docker
+**Tools** · Git · Docker · Jupyter · Gazebo · OpenCV · MediaPipe
 
 ---
 
 ### 🌱 Currently
 
-Working on model interpretability and faithfulness, generative AI, and applied reinforcement
-learning. Looking to collaborate with software teams and open-source projects where I can
-contribute and pick up good practice.
+Working on explainability and faithfulness in NLP models, and on generative-AI applications.
+Open to collaborating on open-source ML tooling.
 
----
-
-### 📫 Reach me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-ashrith01.github.io-2E6DB4)](https://ashrith01.github.io/)
-[![Email](https://img.shields.io/badge/Email-ashrith.vadde@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:ashrith.vadde@gmail.com)
+<!--
+**ashrith01/ashrith01** is a ✨ special ✨ repository: its README.md appears on your GitHub profile.
+-->
